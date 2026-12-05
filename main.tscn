@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://dw3d4b858oj6v"]
+
+[ext_resource type="Script" uid="uid://dp5aulkwxae1s" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="AudioStream" uid="uid://be5y6o442jbqf" path="res://assets/the_mountain-future-technology-152252.mp3" id="2_h2yge"]
+[ext_resource type="AudioStream" uid="uid://cbd21ebg2v60q" path="res://assets/Explosion.mp3" id="3_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://dijcgmem1y3gg" path="res://assets/title.png" id="4_1bvp3"]
+
+[node name="Main" type="Control" unique_id=1697985320]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -640.0
+offset_bottom = -360.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1669735755]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Character" type="TextureRect" parent="." unique_id=1407533296]
+layout_mode = 1
+offset_left = 560.0
+offset_top = 700.0
+offset_right = 1080.0
+offset_bottom = 1380.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hologram" type="TextureRect" parent="." unique_id=1243641846]
+layout_mode = 1
+offset_left = 360.0
+offset_top = 40.0
+offset_right = 920.0
+offset_bottom = 740.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextPanel" type="ColorRect" parent="." unique_id=1881676045]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 1
+offset_top = 520.0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="TextBox" type="Label" parent="TextPanel" unique_id=1307928498]
+layout_mode = 1
+offset_left = 30.0
+offset_top = 20.0
+offset_right = 1250.0
+offset_bottom = 180.0
+theme_override_font_sizes/font_size = 28
+text = "Hello World
+"
+autowrap_mode = 2
+
+[node name="SpeakerBox" type="Label" parent="." unique_id=2018830746]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 470.0
+offset_right = 155.0
+offset_bottom = 515.0
+theme_override_font_sizes/font_size = 32
+text = "Speaker"
+
+[node name="Choices" type="VBoxContainer" parent="." unique_id=1271721517]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ChoiceA" type="Button" parent="Choices" unique_id=1576856092]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+text = "Option A
+"
+
+[node name="ChoiceB" type="Button" parent="Choices" unique_id=1618543492]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+text = "Option B"
+
+[node name="NextButton" type="Button" parent="." unique_id=1741857076]
+layout_mode = 0
+offset_left = 1100.0
+offset_top = 470.0
+offset_right = 1179.0
+offset_bottom = 501.0
+text = "Continue
+"
+
+[node name="StatsBack" type="ColorRect" parent="." unique_id=2105379526]
+layout_mode = 1
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 280.0
+offset_bottom = 56.0
+color = Color(0, 0, 0, 0.5882353)
+
+[node name="StatsLabel" type="Label" parent="." unique_id=1877561709]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 18.0
+offset_right = 270.0
+offset_bottom = 77.0
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 20
+text = "HOPE: 0   GREED: 0
+"
+
+[node name="Fade" type="ColorRect" parent="." unique_id=1817700383]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1008405827]
+stream = ExtResource("2_h2yge")
+
+[node name="Explosion" type="AudioStreamPlayer" parent="." unique_id=711784189]
+stream = ExtResource("3_1bvp3")
+
+[node name="TitleScreen" type="ColorRect" parent="." unique_id=453183970]
+layout_mode = 1
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(1, 1, 1, 0)
+
+[node name="TitleImage" type="TextureRect" parent="TitleScreen" unique_id=1716878388]
+layout_mode = 1
+offset_right = 3840.0
+offset_bottom = 2160.0
+texture = ExtResource("4_1bvp3")
+expand_mode = 1
+
+[node name="StartButton" type="Button" parent="TitleScreen" unique_id=1637696493]
+layout_mode = 1
+offset_left = 70.0
+offset_top = 440.0
+offset_right = 270.0
+offset_bottom = 500.0
+theme_override_font_sizes/font_size = 28
+text = "Start
+"
